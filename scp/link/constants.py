@@ -1,0 +1,18 @@
+"""
+Constantes del protocolo SCP.
+"""
+
+SCP_MAGIC = b"SCP1"
+SCP_VERSION = 1
+
+HEADER_FORMAT = "!4sBBBBIIIH"
+
+HEADER_SIZE = 22
+
+CRC_SIZE = 4
+
+MAX_PAYLOAD_SIZE = 1400
+
+FRAME_TYPE_DATA = 1
+
+FLAG_NONE = 0
